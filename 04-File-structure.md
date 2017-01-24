@@ -16,7 +16,7 @@
 ### `assets`
 - `css` contains compiled `noo.css` and `linea.css`
 - `fonts` contains the font files
-- `images` contains the page's images, divided by category. Put all of your images in this directory, as that's where they get optimised via [Gulp tasks](https://github.com/pimmey/nas-docs/wiki/12-Developing-with-Sass,-Pug-&-Gulp#tasks)
+- `images` contains the page's images, divided by category. Put all of your images in this directory, as that's where they get optimised via [Gulp tasks](https://github.com/pimmey/noo-docs/wiki/12-Developing-with-Sass,-Pug-&-Gulp#tasks)
 - `js` contains the core JavaScript file, config file and various custom scripts
 
 ### `favicons`
