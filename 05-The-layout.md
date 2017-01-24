@@ -23,3 +23,6 @@ You can extend those classes and create your own shapes, say a vertical rectangl
 }
 ```
 There's no need to specify height of those shapes, since padding will do the trick and size them dynamically, depending on the width. Think of it as of a proportion: `padding-bottom: 100%` will give you a 1:1 square, `padding-bottom: 50%` will give you a 2:1 rectangle.
+
+## Parallax
+To activate parallax, simply add `.rellax-on` class to `<body>`. Learn more about the [Rellax.js](https://dixonandmoe.com/rellax/).
