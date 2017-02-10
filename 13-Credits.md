@@ -18,7 +18,6 @@
 - http://materializecss.com/
 - https://github.com/PHPMailer/PHPMailer
 - https://jquery.com/
-- https://p5js.org
 
 ## Dev dependecies
 - http://gulpjs.com/
